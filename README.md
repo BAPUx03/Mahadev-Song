@@ -1,3 +1,9 @@
+<div align="center">
+
+![Mahadev Song](https://readme-typing-svg.demolab.com?font=Inter&size=26&pause=1200&color=7C3AED&center=true&vCenter=true&width=760&height=70&lines=Mahadev%20Song;Professional+web+project)
+
+</div>
+
 # Mahadev
 
 Single-page devotional listening room. Next.js App Router, Tailwind v4, YouTube IFrame API.
